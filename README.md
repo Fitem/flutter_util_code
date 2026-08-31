@@ -1,3 +1,5 @@
+
+
 # flutter_util_code
 
 [![Pub](https://img.shields.io/pub/v/flutter_util_code.svg)](https://pub.dev/packages/flutter_util_code)
@@ -11,7 +13,7 @@ Language: English | [简体中文](README-ZH.md)
 Add dependencies in pubspec.yaml:
 
 ~~~yaml
-dependencies：
+dependencies:
   flutter_util_code: ^latest_version
 ~~~
 
